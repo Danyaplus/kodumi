@@ -1,0 +1,260 @@
+{
+  "en": {
+    "python": {
+      "definition": "Python is a general-purpose programming language with readable syntax and a large library ecosystem. It is suited to scripts, data processing and desktop tools.",
+      "application": "We use it for Telegram bots, file processing, desktop utilities and automating routine tasks."
+    },
+    "php": {
+      "definition": "PHP is a server-side language commonly used to build dynamic websites and applications that run on conventional web hosting.",
+      "application": "It can power forms, accounts, database-backed pages and server-side integrations."
+    },
+    "javascript": {
+      "definition": "JavaScript is the programming language of interactive web pages. It runs in browsers and can also run on servers through environments such as Node.js.",
+      "application": "We use it for dynamic interfaces, game logic, requests to APIs, forms and realtime user interactions."
+    },
+    "react": {
+      "definition": "React is a JavaScript library for building interfaces from reusable components. It updates the interface when application state changes, without requiring a full page reload.",
+      "application": "We build game screens, navigation, dashboards, profiles, settings and multilingual adaptive interfaces with it."
+    },
+    "nodejs": {
+      "definition": "Node.js is a runtime that executes JavaScript outside a browser. Its event-driven architecture is useful for network applications and concurrent I/O operations.",
+      "application": "We use it for backend routes, API endpoints, real-time game sessions, integrations and server-side validation."
+    },
+    "sql": {
+      "definition": "SQL is a language for working with relational databases. It allows applications to define tables and relationships, select and change records, aggregate statistics and manage transactions. SQL dialects differ between database engines.",
+      "application": "We design schemas, write queries and prepare migrations between compatible databases. Each migration needs checks of data types, constraints, queries, indexes and backups."
+    },
+    "supabase": {
+      "definition": "Supabase is a backend platform built around PostgreSQL, offering authentication, storage and APIs.",
+      "application": "It is an option for prototypes and projects that need managed infrastructure; we have also migrated away from it when a different database fits better."
+    },
+    "html-css": {
+      "definition": "HTML describes the structure of a web page; CSS controls visual styling, layout, typography and responsive behavior.",
+      "application": "We use them to create layouts, themes, animations and accessible interfaces across different devices."
+    },
+    "typescript": {
+      "definition": "TypeScript extends JavaScript with static types and tooling that catches many mistakes before execution.",
+      "application": "An option for larger frontends, APIs and shared data contracts."
+    },
+    "lua": {
+      "definition": "Lua is a lightweight scripting language often embedded in games and applications. Luau is a related language used by Roblox.",
+      "application": "An option for game scripts, game mechanics and extensible tools, depending on the platform."
+    },
+    "java": {
+      "definition": "Java is a statically typed language running on the JVM, widely used for backend services and cross-platform applications.",
+      "application": "An option for server tools, Java applications and game plugins depending on requirements."
+    },
+    "mysql": {
+      "definition": "MySQL is a relational database management system using SQL. It supports structured records, indexes and transactions.",
+      "application": "We use it as the database for Kodumi Games after migrating from Supabase. It also suits accounts, catalogs and business data."
+    },
+    "postgresql": {
+      "definition": "PostgreSQL is an open-source relational database with rich data types, constraints and advanced SQL features.",
+      "application": "Suitable for complex data relationships and as a migration target after compatibility review."
+    },
+    "mariadb": {
+      "definition": "MariaDB is a relational database developed from MySQL, with significant compatibility but differences in features and behavior.",
+      "application": "An option for hosting and SQL migrations when versions and queries are compatible."
+    },
+    "sqlite": {
+      "definition": "SQLite is an embedded relational database that stores data in a local file instead of a separate database server.",
+      "application": "Useful for desktop utilities, prototypes and local storage where concurrent server workloads are not needed."
+    },
+    "socketio": {
+      "definition": "Socket.IO is a library for bidirectional event-based communication between clients and servers, with connection handling and fallback transports.",
+      "application": "Useful for multiplayer sessions, live notifications, chat and reconnection flows."
+    },
+    "vite": {
+      "definition": "Vite is a frontend development and build tool. It provides a development server and produces optimized static assets for deployment.",
+      "application": "We use it for building and publishing React websites such as this catalog."
+    },
+    "git": {
+      "definition": "Git tracks changes in source code; GitHub hosts repositories and supports collaboration and automated deployment workflows.",
+      "application": "We use version control, project repositories and automated builds for publishing websites."
+    },
+    "telegram-api": {
+      "definition": "Telegram Bot API lets applications send and receive messages and provide commands, buttons, and other bot features.",
+      "application": "We develop bots for notifications, support, intake forms and workflow automation."
+    },
+    "openai-api": {
+      "definition": "OpenAI API connects applications to AI models for processing language and other supported inputs. It can be paired with project knowledge and controlled tools.",
+      "application": "An integration option for site assistants, knowledge-base answers and text automation, subject to API costs and access controls."
+    },
+    "pyqt": {
+      "definition": "PyQt provides Python bindings for the Qt interface framework for desktop applications.",
+      "application": "We use it for desktop tools, interactive workspaces and utilities with graphical controls."
+    }
+  },
+  "ru": {
+    "python": {
+      "definition": "Python — универсальный язык программирования с понятным синтаксисом и большим набором библиотек. Он подходит для автоматизации, обработки данных и приложений с графическим интерфейсом.",
+      "application": "Используем Python для Telegram-ботов, обработки файлов, настольных утилит и автоматизации повторяющихся задач."
+    },
+    "php": {
+      "definition": "PHP — серверный язык для динамических сайтов и веб-приложений, который поддерживается многими обычными хостингами.",
+      "application": "Подходит для форм, личных кабинетов, страниц с данными из базы и серверных интеграций."
+    },
+    "javascript": {
+      "definition": "JavaScript — язык программирования, который отвечает за интерактивность веб-страниц. Он работает в браузере, а через Node.js также на сервере.",
+      "application": "Используем для игровых механик, интерфейсов, форм, запросов к API, обновления данных и взаимодействия пользователей."
+    },
+    "react": {
+      "definition": "React — библиотека JavaScript для создания интерфейсов из независимых компонентов. Она обновляет экран при изменении состояния приложения без полной перезагрузки страницы.",
+      "application": "Используем для игровых экранов, навигации, админ-панелей, профилей, настроек и адаптивных мультиязычных интерфейсов."
+    },
+    "nodejs": {
+      "definition": "Node.js — среда выполнения JavaScript вне браузера. Событийная архитектура удобна для серверных приложений и сетевых операций.",
+      "application": "Используем для backend, API, игровых сессий в реальном времени, интеграций и проверки действий пользователей на сервере."
+    },
+    "sql": {
+      "definition": "SQL — язык работы с реляционными базами данных. С его помощью создают таблицы и связи, ищут и обновляют записи, вычисляют статистику и выполняют транзакции. Разные СУБД имеют собственные диалекты SQL.",
+      "application": "Проектируем структуру данных, пишем запросы, организуем экспорт и миграции. При переносе проверяем типы данных, ограничения, индексы, совместимость запросов и резервные копии."
+    },
+    "supabase": {
+      "definition": "Supabase — облачная backend-платформа на основе PostgreSQL с авторизацией, хранилищем и API.",
+      "application": "Подходит для прототипов и проектов с управляемой инфраструктурой. При необходимости переносим данные на другую СУБД."
+    },
+    "html-css": {
+      "definition": "HTML задаёт структуру веб-страницы, а CSS отвечает за её оформление, расположение элементов, шрифты и адаптивность.",
+      "application": "Используем для вёрстки, тем оформления, анимаций и удобного отображения на разных устройствах."
+    },
+    "typescript": {
+      "definition": "TypeScript расширяет JavaScript статической типизацией и помогает обнаруживать ошибки ещё до выполнения программы.",
+      "application": "Можем применять для крупных интерфейсов, API и общих моделей данных."
+    },
+    "lua": {
+      "definition": "Lua — лёгкий скриптовый язык, который часто встраивают в игры и приложения. В Roblox используется родственный язык Luau.",
+      "application": "Можем рассматривать для игровых сценариев, механик и расширений с учётом выбранной платформы."
+    },
+    "java": {
+      "definition": "Java — язык со статической типизацией, выполняемый на JVM. Применяется для серверных систем и кроссплатформенных программ.",
+      "application": "Можем рассматривать для серверных инструментов, приложений Java и игровых плагинов в зависимости от задачи."
+    },
+    "mysql": {
+      "definition": "MySQL — реляционная система управления базами данных, использующая SQL. Поддерживает структурированные записи, индексы и транзакции.",
+      "application": "Используем как базу Kodumi Games после миграции с Supabase. Подходит для аккаунтов, каталогов и бизнес-данных."
+    },
+    "postgresql": {
+      "definition": "PostgreSQL — открытая реляционная СУБД с расширенными типами данных, ограничениями и возможностями SQL.",
+      "application": "Подходит для сложных связей между данными и как цель миграции после проверки совместимости."
+    },
+    "mariadb": {
+      "definition": "MariaDB — реляционная СУБД, созданная на основе MySQL. Во многом совместима с ним, но имеет отличия в функциях и поведении.",
+      "application": "Подходит для хостинга и SQL-миграций после проверки версий и запросов."
+    },
+    "sqlite": {
+      "definition": "SQLite — встраиваемая реляционная база, которая хранит данные в локальном файле вместо отдельного сервера.",
+      "application": "Подходит для настольных утилит, прототипов и локального хранения без высокой серверной нагрузки."
+    },
+    "socketio": {
+      "definition": "Socket.IO — библиотека для двустороннего обмена событиями между клиентом и сервером, с обработкой соединений и запасными транспортами.",
+      "application": "Подходит для мультиплеера, чатов, уведомлений и переподключений."
+    },
+    "vite": {
+      "definition": "Vite — инструмент разработки и сборки frontend. Он предоставляет сервер разработки и формирует оптимизированные файлы для публикации.",
+      "application": "Используем для сборки и публикации React-сайтов, включая этот каталог."
+    },
+    "git": {
+      "definition": "Git отслеживает изменения в исходном коде, а GitHub позволяет хранить репозитории, совместно работать и автоматизировать публикацию.",
+      "application": "Используем для контроля версий, хранения проектов и автоматической сборки сайтов."
+    },
+    "telegram-api": {
+      "definition": "Telegram Bot API позволяет программам отправлять и получать сообщения, создавать команды, кнопки и другие функции ботов.",
+      "application": "Используем для ботов поддержки, уведомлений, приёма заявок и автоматизации рабочих процессов."
+    },
+    "openai-api": {
+      "definition": "OpenAI API позволяет подключать модели ИИ для обработки текста и других поддерживаемых данных. Их можно связывать с базой знаний проекта и разрешёнными инструментами.",
+      "application": "Можем интегрировать ассистентов сайта, ответы по базе знаний и автоматизацию текста с учётом расходов API и ограничений доступа."
+    },
+    "pyqt": {
+      "definition": "PyQt — привязки Python к фреймворку Qt для создания настольных программ с графическим интерфейсом.",
+      "application": "Используем для настольных инструментов, интерактивных рабочих областей и утилит с графическими элементами."
+    }
+  },
+  "uk": {
+    "python": {
+      "definition": "Python — універсальна мова програмування зі зрозумілим синтаксисом і великим набором бібліотек. Підходить для автоматизації, обробки даних та застосунків із графічним інтерфейсом.",
+      "application": "Використовуємо для Telegram-ботів, обробки файлів, настільних утиліт і автоматизації повторюваних задач."
+    },
+    "php": {
+      "definition": "PHP — серверна мова для динамічних сайтів і веб-застосунків, яку підтримують численні хостинги.",
+      "application": "Підходить для форм, кабінетів, сторінок із даними з бази та серверних інтеграцій."
+    },
+    "javascript": {
+      "definition": "JavaScript — мова програмування, що відповідає за інтерактивність веб-сторінок. Працює у браузері, а через Node.js також на сервері.",
+      "application": "Використовуємо для ігрових механік, інтерфейсів, форм, запитів до API, оновлення даних і взаємодії користувачів."
+    },
+    "react": {
+      "definition": "React — бібліотека JavaScript для створення інтерфейсів із незалежних компонентів. Оновлює екран при зміні стану застосунку без повного перезавантаження сторінки.",
+      "application": "Використовуємо для ігрових екранів, навігації, адмін-панелей, профілів, налаштувань і адаптивних багатомовних інтерфейсів."
+    },
+    "nodejs": {
+      "definition": "Node.js — середовище виконання JavaScript поза браузером. Подієва архітектура зручна для серверних застосунків і мережевих операцій.",
+      "application": "Використовуємо для backend, API, ігрових сесій у реальному часі, інтеграцій і перевірки дій користувачів на сервері."
+    },
+    "sql": {
+      "definition": "SQL — мова роботи з реляційними базами даних. Дає змогу створювати таблиці й зв’язки, знаходити та змінювати записи, обчислювати статистику й виконувати транзакції. Різні СКБД мають власні діалекти SQL.",
+      "application": "Проєктуємо структуру даних, пишемо запити, організовуємо експорт і міграції. При перенесенні перевіряємо типи даних, обмеження, індекси, сумісність запитів і резервні копії."
+    },
+    "supabase": {
+      "definition": "Supabase — хмарна backend-платформа на основі PostgreSQL з авторизацією, сховищем та API.",
+      "application": "Підходить для прототипів і проєктів із керованою інфраструктурою. За потреби переносимо дані до іншої СКБД."
+    },
+    "html-css": {
+      "definition": "HTML задає структуру веб-сторінки, а CSS відповідає за оформлення, розташування елементів, шрифти й адаптивність.",
+      "application": "Використовуємо для верстки, тем оформлення, анімацій і зручного відображення на різних пристроях."
+    },
+    "typescript": {
+      "definition": "TypeScript розширює JavaScript статичною типізацією та допомагає знаходити помилки до виконання програми.",
+      "application": "Можемо застосовувати для великих інтерфейсів, API та спільних моделей даних."
+    },
+    "lua": {
+      "definition": "Lua — легка скриптова мова, яку часто вбудовують в ігри й застосунки. У Roblox використовується споріднена мова Luau.",
+      "application": "Можемо розглядати для ігрових сценаріїв, механік і розширень з урахуванням платформи."
+    },
+    "java": {
+      "definition": "Java — мова зі статичною типізацією, що виконується на JVM. Використовується для серверних систем і кросплатформних програм.",
+      "application": "Можемо розглядати для серверних інструментів, застосунків Java та ігрових плагінів залежно від задачі."
+    },
+    "mysql": {
+      "definition": "MySQL — реляційна система керування базами даних, що використовує SQL. Підтримує структуровані записи, індекси й транзакції.",
+      "application": "Використовуємо як базу Kodumi Games після міграції з Supabase. Підходить для акаунтів, каталогів і бізнес-даних."
+    },
+    "postgresql": {
+      "definition": "PostgreSQL — відкрита реляційна СКБД із розширеними типами даних, обмеженнями й можливостями SQL.",
+      "application": "Підходить для складних зв’язків між даними та як ціль міграції після перевірки сумісності."
+    },
+    "mariadb": {
+      "definition": "MariaDB — реляційна СКБД, створена на основі MySQL. Значною мірою сумісна з ним, але має відмінності у функціях і поведінці.",
+      "application": "Підходить для хостингу та SQL-міграцій після перевірки версій і запитів."
+    },
+    "sqlite": {
+      "definition": "SQLite — вбудована реляційна база, яка зберігає дані у локальному файлі замість окремого сервера.",
+      "application": "Підходить для настільних утиліт, прототипів і локального зберігання без високого серверного навантаження."
+    },
+    "socketio": {
+      "definition": "Socket.IO — бібліотека двостороннього обміну подіями між клієнтом і сервером з обробкою з’єднань і резервними транспортами.",
+      "application": "Підходить для мультиплеєра, чатів, сповіщень і перепідключень."
+    },
+    "vite": {
+      "definition": "Vite — інструмент розробки та збирання frontend. Надає сервер розробки й формує оптимізовані файли для публікації.",
+      "application": "Використовуємо для збирання та публікації React-сайтів, зокрема цього каталогу."
+    },
+    "git": {
+      "definition": "Git відстежує зміни у вихідному коді, а GitHub дає змогу зберігати репозиторії, співпрацювати й автоматизувати публікацію.",
+      "application": "Використовуємо для контролю версій, зберігання проєктів та автоматичного збирання сайтів."
+    },
+    "telegram-api": {
+      "definition": "Telegram Bot API дає застосункам змогу надсилати й отримувати повідомлення, створювати команди, кнопки та інші функції ботів.",
+      "application": "Використовуємо для ботів підтримки, сповіщень, приймання заявок і автоматизації процесів."
+    },
+    "openai-api": {
+      "definition": "OpenAI API дає змогу підключати моделі ШІ для обробки тексту та інших підтримуваних даних. Їх можна поєднувати з базою знань і дозволеними інструментами.",
+      "application": "Можемо інтегрувати асистентів сайту, відповіді за базою знань і автоматизацію тексту з урахуванням витрат API та обмежень доступу."
+    },
+    "pyqt": {
+      "definition": "PyQt — прив’язки Python до фреймворку Qt для створення настільних програм із графічним інтерфейсом.",
+      "application": "Використовуємо для настільних інструментів, інтерактивних робочих областей та утиліт із графічними елементами."
+    }
+  }
+}
