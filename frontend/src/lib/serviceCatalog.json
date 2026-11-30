@@ -1,0 +1,440 @@
+{
+  "en": [
+    {
+      "id": "web",
+      "icon": "web",
+      "color": "#32cfff",
+      "title": "Web development",
+      "text": "Build responsive websites and web services that make your business or idea accessible online.",
+      "examples": [
+        "Company websites and landing pages",
+        "Web applications and online catalogs",
+        "Personal accounts and multilingual interfaces"
+      ]
+    },
+    {
+      "id": "games",
+      "icon": "game",
+      "color": "#bf5dff",
+      "title": "Game platforms",
+      "text": "Create browser games and gaming ecosystems with engaging social and progression features.",
+      "examples": [
+        "Multiplayer browser games",
+        "Player profiles, rankings and achievements",
+        "Game lobbies, rewards and matchmaking"
+      ]
+    },
+    {
+      "id": "software",
+      "icon": "code",
+      "color": "#25e6b2",
+      "title": "Software & automation",
+      "text": "Develop and improve software that saves time, reduces repetitive tasks and simplifies everyday operations.",
+      "examples": [
+        "Python utilities and desktop applications",
+        "File and data processing automation",
+        "Workflow improvements and scheduled tasks"
+      ]
+    },
+    {
+      "id": "telegram",
+      "icon": "send",
+      "color": "#48baff",
+      "title": "Telegram bots",
+      "text": "Develop, configure and connect Telegram bots for communication, customer requests and routine operations.",
+      "examples": [
+        "Menus, commands and interactive buttons",
+        "Requests, notifications and support",
+        "Database integration, deployment and setup"
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "brain",
+      "color": "#a18bff",
+      "title": "AI integration",
+      "text": "Integrate existing AI models into products to help users find information, get answers and process content.",
+      "examples": [
+        "AI assistants and conversational chatbots",
+        "Answers based on project documentation",
+        "Text processing and controlled API actions"
+      ]
+    },
+    {
+      "id": "backend",
+      "icon": "server",
+      "color": "#68a7ff",
+      "title": "Backend & APIs",
+      "text": "Build the server-side logic that connects interfaces, users and application data.",
+      "examples": [
+        "REST APIs and application logic",
+        "Authentication and access permissions",
+        "Real-time events and WebSocket connections"
+      ]
+    },
+    {
+      "id": "database",
+      "icon": "database",
+      "color": "#26d9c3",
+      "title": "Databases & migration",
+      "text": "Organize structured data and help move it between systems while preserving its integrity.",
+      "examples": [
+        "SQL database design",
+        "Queries, filters and data exports",
+        "Data migration and backup setup"
+      ]
+    },
+    {
+      "id": "admin",
+      "icon": "dashboard",
+      "color": "#8f9dff",
+      "title": "Admin panels & dashboards",
+      "text": "Make it easier to manage a product, its users and content from one interface.",
+      "examples": [
+        "Admin panels and moderation tools",
+        "Statistics and activity dashboards",
+        "Content and role management"
+      ]
+    },
+    {
+      "id": "design",
+      "icon": "palette",
+      "color": "#ee8dff",
+      "title": "UI/UX & interface design",
+      "text": "Design clear, visually consistent interfaces adapted to different screens and user needs.",
+      "examples": [
+        "Interface prototypes and components",
+        "Responsive layouts and navigation",
+        "Light and dark themes"
+      ]
+    },
+    {
+      "id": "integrations",
+      "icon": "link",
+      "color": "#52d3ff",
+      "title": "Service integrations",
+      "text": "Connect existing services so that information flows between tools without unnecessary manual steps.",
+      "examples": [
+        "Third-party APIs and webhooks",
+        "Messaging and notification services",
+        "Data synchronization between applications"
+      ]
+    },
+    {
+      "id": "quality",
+      "icon": "check",
+      "color": "#55df91",
+      "title": "Testing & improvement",
+      "text": "Review existing products, find functional problems and improve the experience before and after release.",
+      "examples": [
+        "Functional and responsive testing",
+        "Bug fixing and performance optimization",
+        "Basic technical SEO and deployment setup"
+      ]
+    },
+    {
+      "id": "custom",
+      "icon": "layers",
+      "color": "#ffb04f",
+      "title": "Custom projects",
+      "text": "Turn a specific idea or problem into a practical digital solution with scope defined around your needs.",
+      "examples": [
+        "Requirements and technical planning",
+        "MVPs and proof-of-concept prototypes",
+        "Custom tools and iterative development"
+      ]
+    }
+  ],
+  "ru": [
+    {
+      "id": "web",
+      "icon": "web",
+      "color": "#32cfff",
+      "title": "Веб-разработка",
+      "text": "Создаём адаптивные сайты и веб-сервисы, чтобы представить бизнес в интернете и дать клиентам удобный доступ к услугам.",
+      "examples": [
+        "Сайты компаний и лендинги",
+        "Веб-приложения и онлайн-каталоги",
+        "Личные кабинеты и мультиязычные интерфейсы"
+      ]
+    },
+    {
+      "id": "games",
+      "icon": "game",
+      "color": "#bf5dff",
+      "title": "Игровые платформы",
+      "text": "Разрабатываем браузерные игры и игровые экосистемы с социальными возможностями и системой прогресса.",
+      "examples": [
+        "Многопользовательские браузерные игры",
+        "Профили, рейтинги и достижения",
+        "Игровые комнаты, награды и подбор игроков"
+      ]
+    },
+    {
+      "id": "software",
+      "icon": "code",
+      "color": "#25e6b2",
+      "title": "Программные решения и автоматизация",
+      "text": "Создаём и совершенствуем программы, которые экономят время, сокращают ручную работу и упрощают рабочие процессы.",
+      "examples": [
+        "Утилиты на Python и настольные приложения",
+        "Автоматизация обработки файлов и данных",
+        "Оптимизация процессов и задачи по расписанию"
+      ]
+    },
+    {
+      "id": "telegram",
+      "icon": "send",
+      "color": "#48baff",
+      "title": "Telegram-боты",
+      "text": "Разрабатываем и настраиваем Telegram-ботов под задачи бизнеса, общения с клиентами и автоматизации.",
+      "examples": [
+        "Меню, команды и интерактивные кнопки",
+        "Приём заявок, уведомления и поддержка",
+        "Подключение базы данных, запуск и настройка"
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "brain",
+      "color": "#a18bff",
+      "title": "Интеграция искусственного интеллекта",
+      "text": "Подключаем существующие ИИ-модели к проектам, чтобы помогать пользователям находить информацию, получать ответы и обрабатывать контент.",
+      "examples": [
+        "ИИ-ассистенты и диалоговые чат-боты",
+        "Ответы на основе документации проекта",
+        "Обработка текста и управляемые действия через API"
+      ]
+    },
+    {
+      "id": "backend",
+      "icon": "server",
+      "color": "#68a7ff",
+      "title": "Backend и API",
+      "text": "Создаём серверную логику, которая связывает интерфейсы, пользователей и данные приложения.",
+      "examples": [
+        "REST API и бизнес-логика",
+        "Авторизация и права доступа",
+        "События в реальном времени и WebSocket"
+      ]
+    },
+    {
+      "id": "database",
+      "icon": "database",
+      "color": "#26d9c3",
+      "title": "Базы данных и миграция",
+      "text": "Организуем хранение данных и переносим их между системами с проверкой целостности.",
+      "examples": [
+        "Проектирование SQL-баз данных",
+        "Запросы, фильтры и экспорт данных",
+        "Миграция данных и настройка резервного копирования"
+      ]
+    },
+    {
+      "id": "admin",
+      "icon": "dashboard",
+      "color": "#8f9dff",
+      "title": "Админ-панели и дашборды",
+      "text": "Создаём удобные инструменты управления продуктом, пользователями и контентом в одном интерфейсе.",
+      "examples": [
+        "Админ-панели и инструменты модерации",
+        "Статистика и панели активности",
+        "Управление контентом и ролями"
+      ]
+    },
+    {
+      "id": "design",
+      "icon": "palette",
+      "color": "#ee8dff",
+      "title": "UI/UX и дизайн интерфейсов",
+      "text": "Проектируем понятные и визуально цельные интерфейсы для разных экранов и потребностей пользователей.",
+      "examples": [
+        "Прототипы и компоненты интерфейса",
+        "Адаптивные макеты и навигация",
+        "Светлые и тёмные темы"
+      ]
+    },
+    {
+      "id": "integrations",
+      "icon": "link",
+      "color": "#52d3ff",
+      "title": "Интеграции сервисов",
+      "text": "Связываем существующие сервисы, чтобы данные передавались между инструментами без лишних ручных действий.",
+      "examples": [
+        "Сторонние API и вебхуки",
+        "Сервисы сообщений и уведомлений",
+        "Синхронизация данных между приложениями"
+      ]
+    },
+    {
+      "id": "quality",
+      "icon": "check",
+      "color": "#55df91",
+      "title": "Тестирование и улучшение",
+      "text": "Проверяем существующие продукты, выявляем ошибки и улучшаем работу до и после запуска.",
+      "examples": [
+        "Функциональное тестирование и проверка адаптивности",
+        "Исправление ошибок и оптимизация скорости",
+        "Базовое техническое SEO и настройка публикации"
+      ]
+    },
+    {
+      "id": "custom",
+      "icon": "layers",
+      "color": "#ffb04f",
+      "title": "Индивидуальные проекты",
+      "text": "Превращаем конкретную идею или проблему в практическое цифровое решение с учётом ваших задач.",
+      "examples": [
+        "Требования и техническое планирование",
+        "MVP и прототипы для проверки идей",
+        "Нестандартные инструменты и поэтапная разработка"
+      ]
+    }
+  ],
+  "uk": [
+    {
+      "id": "web",
+      "icon": "web",
+      "color": "#32cfff",
+      "title": "Веб-розробка",
+      "text": "Створюємо адаптивні сайти та вебсервіси, щоб представити бізнес в інтернеті й надати клієнтам зручний доступ до послуг.",
+      "examples": [
+        "Сайти компаній і лендинги",
+        "Вебзастосунки та онлайн-каталоги",
+        "Особисті кабінети й багатомовні інтерфейси"
+      ]
+    },
+    {
+      "id": "games",
+      "icon": "game",
+      "color": "#bf5dff",
+      "title": "Ігрові платформи",
+      "text": "Розробляємо браузерні ігри та ігрові екосистеми із соціальними можливостями й системою прогресу.",
+      "examples": [
+        "Багатокористувацькі браузерні ігри",
+        "Профілі, рейтинги й досягнення",
+        "Ігрові кімнати, нагороди та підбір гравців"
+      ]
+    },
+    {
+      "id": "software",
+      "icon": "code",
+      "color": "#25e6b2",
+      "title": "Програмні рішення й автоматизація",
+      "text": "Створюємо та вдосконалюємо програми, які заощаджують час, скорочують ручну роботу й спрощують робочі процеси.",
+      "examples": [
+        "Утиліти на Python і настільні застосунки",
+        "Автоматизація обробки файлів і даних",
+        "Оптимізація процесів і завдання за розкладом"
+      ]
+    },
+    {
+      "id": "telegram",
+      "icon": "send",
+      "color": "#48baff",
+      "title": "Telegram-боти",
+      "text": "Розробляємо й налаштовуємо Telegram-ботів для завдань бізнесу, спілкування з клієнтами та автоматизації.",
+      "examples": [
+        "Меню, команди й інтерактивні кнопки",
+        "Приймання заявок, сповіщення та підтримка",
+        "Підключення бази даних, запуск і налаштування"
+      ]
+    },
+    {
+      "id": "ai",
+      "icon": "brain",
+      "color": "#a18bff",
+      "title": "Інтеграція штучного інтелекту",
+      "text": "Підключаємо наявні ШІ-моделі до проєктів, щоб допомагати користувачам знаходити інформацію, отримувати відповіді й обробляти контент.",
+      "examples": [
+        "ШІ-асистенти та діалогові чат-боти",
+        "Відповіді на основі документації проєкту",
+        "Обробка тексту й керовані дії через API"
+      ]
+    },
+    {
+      "id": "backend",
+      "icon": "server",
+      "color": "#68a7ff",
+      "title": "Backend та API",
+      "text": "Створюємо серверну логіку, яка поєднує інтерфейси, користувачів і дані застосунку.",
+      "examples": [
+        "REST API та бізнес-логіка",
+        "Авторизація і права доступу",
+        "Події в реальному часі та WebSocket"
+      ]
+    },
+    {
+      "id": "database",
+      "icon": "database",
+      "color": "#26d9c3",
+      "title": "Бази даних і міграція",
+      "text": "Організовуємо зберігання даних і перенесення між системами з перевіркою цілісності.",
+      "examples": [
+        "Проєктування SQL-баз даних",
+        "Запити, фільтри та експорт даних",
+        "Міграція даних і налаштування резервного копіювання"
+      ]
+    },
+    {
+      "id": "admin",
+      "icon": "dashboard",
+      "color": "#8f9dff",
+      "title": "Адмін-панелі й дашборди",
+      "text": "Створюємо зручні інструменти керування продуктом, користувачами та контентом в одному інтерфейсі.",
+      "examples": [
+        "Адмін-панелі й інструменти модерації",
+        "Статистика та панелі активності",
+        "Керування контентом і ролями"
+      ]
+    },
+    {
+      "id": "design",
+      "icon": "palette",
+      "color": "#ee8dff",
+      "title": "UI/UX і дизайн інтерфейсів",
+      "text": "Проєктуємо зрозумілі та візуально цілісні інтерфейси для різних екранів і потреб користувачів.",
+      "examples": [
+        "Прототипи й компоненти інтерфейсу",
+        "Адаптивні макети та навігація",
+        "Світлі й темні теми"
+      ]
+    },
+    {
+      "id": "integrations",
+      "icon": "link",
+      "color": "#52d3ff",
+      "title": "Інтеграції сервісів",
+      "text": "Поєднуємо наявні сервіси, щоб дані передавалися між інструментами без зайвих ручних дій.",
+      "examples": [
+        "Сторонні API та вебхуки",
+        "Сервіси повідомлень і сповіщень",
+        "Синхронізація даних між застосунками"
+      ]
+    },
+    {
+      "id": "quality",
+      "icon": "check",
+      "color": "#55df91",
+      "title": "Тестування й удосконалення",
+      "text": "Перевіряємо наявні продукти, виявляємо помилки й покращуємо роботу до та після запуску.",
+      "examples": [
+        "Функціональне тестування й перевірка адаптивності",
+        "Виправлення помилок та оптимізація швидкості",
+        "Базове технічне SEO й налаштування публікації"
+      ]
+    },
+    {
+      "id": "custom",
+      "icon": "layers",
+      "color": "#ffb04f",
+      "title": "Індивідуальні проєкти",
+      "text": "Перетворюємо конкретну ідею чи проблему на практичне цифрове рішення з урахуванням ваших завдань.",
+      "examples": [
+        "Вимоги й технічне планування",
+        "MVP і прототипи для перевірки ідей",
+        "Нестандартні інструменти та поетапна розробка"
+      ]
+    }
+  ]
+}
