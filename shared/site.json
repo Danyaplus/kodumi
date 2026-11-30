@@ -1,0 +1,469 @@
+{
+  "siteUrl": "https://danyaplus.github.io/kodumi",
+  "brand": "Kodumi",
+  "email": "",
+  "telegramUrl": "",
+  "githubUrl": "",
+  "portfolioUrl": "",
+  "projects": [
+    {
+      "slug": "kodumi-games",
+      "name": "Kodumi Games",
+      "category": "games",
+      "status": "In development",
+      "featured": true,
+      "summary": "A multiplayer browser gaming platform with profiles, progression and customization.",
+      "description": "Kodumi Games brings together online games, social features and personalization in one interface. The project is evolving as a standalone product inside the Kodumi ecosystem.",
+      "technologies": [
+        "javascript",
+        "react",
+        "nodejs",
+        "sql",
+        "mysql",
+        "html-css",
+        "socketio",
+        "vite",
+        "git"
+      ],
+      "features": [
+        "Online games and matches",
+        "Profiles, stats and achievements",
+        "Chat and personalization",
+        "Platform administration"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {
+        "javascript": "Logic for both the client and server parts.",
+        "react": "Interface components, game screens and admin tools.",
+        "nodejs": "Server logic and real-time multiplayer interactions.",
+        "sql": "Storage and structured data processing."
+      }
+    },
+    {
+      "slug": "demo-business",
+      "name": "Business Hub",
+      "category": "web",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A concept for a workspace that brings business tasks, clients and reports together.",
+      "description": "A sample dashboard for organizing a company’s daily operations.",
+      "features": [
+        "Task management",
+        "Client directory",
+        "Reports and activity"
+      ],
+      "technologies": [
+        "javascript",
+        "react",
+        "nodejs",
+        "sql"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт единой платформы для задач, клиентов и отчётов бизнеса.",
+          "description": "Демонстрационный кабинет для организации ежедневной работы компании.",
+          "features": [
+            "Управление задачами",
+            "База клиентов",
+            "Отчёты и активность"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт єдиної платформи для завдань, клієнтів і звітів бізнесу.",
+          "description": "Демонстраційний кабінет для організації щоденної роботи компанії.",
+          "features": [
+            "Керування завданнями",
+            "База клієнтів",
+            "Звіти й активність"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "demo-price",
+      "name": "PriceScope",
+      "category": "web",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A concept for comparing product prices across online stores.",
+      "description": "A sample product search experience with price comparisons and filters.",
+      "features": [
+        "Product search",
+        "Price comparison",
+        "Category filters"
+      ],
+      "technologies": [
+        "javascript",
+        "react",
+        "php",
+        "sql"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт сайта для сравнения цен на товары в интернет-магазинах.",
+          "description": "Демонстрационный поиск товаров с сопоставлением цен и фильтрами.",
+          "features": [
+            "Поиск товаров",
+            "Сравнение цен",
+            "Фильтры по категориям"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт сайту для порівняння цін на товари в інтернет-магазинах.",
+          "description": "Демонстраційний пошук товарів із порівнянням цін і фільтрами.",
+          "features": [
+            "Пошук товарів",
+            "Порівняння цін",
+            "Фільтри за категоріями"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "demo-flow",
+      "name": "FlowDesk",
+      "category": "software",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A desktop utility concept for organizing files and everyday workflows.",
+      "description": "A sample tool for routine file operations and task automation.",
+      "features": [
+        "File organization",
+        "Batch operations",
+        "Activity history"
+      ],
+      "technologies": [
+        "python",
+        "sql"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт программы для организации файлов и повседневных процессов.",
+          "description": "Пример инструмента для рутинных операций с файлами и автоматизации задач.",
+          "features": [
+            "Организация файлов",
+            "Пакетные операции",
+            "История действий"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт програми для організації файлів і щоденних процесів.",
+          "description": "Приклад інструмента для рутинних операцій із файлами й автоматизації завдань.",
+          "features": [
+            "Організація файлів",
+            "Пакетні операції",
+            "Історія дій"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "demo-bot",
+      "name": "NotifyFlow",
+      "category": "bots",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A bot concept for reminders, notifications and simple automation.",
+      "description": "A sample messaging assistant for keeping track of routine tasks.",
+      "features": [
+        "Reminders",
+        "Notifications",
+        "Scheduled actions"
+      ],
+      "technologies": [
+        "python",
+        "sql"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт бота для напоминаний, уведомлений и простой автоматизации.",
+          "description": "Демонстрационный помощник в мессенджере для повседневных задач.",
+          "features": [
+            "Напоминания",
+            "Уведомления",
+            "Действия по расписанию"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт бота для нагадувань, сповіщень і простої автоматизації.",
+          "description": "Демонстраційний помічник у месенджері для щоденних завдань.",
+          "features": [
+            "Нагадування",
+            "Сповіщення",
+            "Дії за розкладом"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "demo-studio",
+      "name": "StudioBoard",
+      "category": "web",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A concept for planning creative projects and sharing progress.",
+      "description": "A sample collaborative board for ideas, tasks and project milestones.",
+      "features": [
+        "Project boards",
+        "Task lists",
+        "Progress overview"
+      ],
+      "technologies": [
+        "react",
+        "javascript",
+        "supabase"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт платформы для планирования творческих проектов.",
+          "description": "Пример совместной доски для идей, задач и этапов проекта.",
+          "features": [
+            "Доски проектов",
+            "Списки задач",
+            "Обзор прогресса"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт платформи для планування творчих проєктів.",
+          "description": "Приклад спільної дошки для ідей, завдань та етапів проєкту.",
+          "features": [
+            "Дошки проєктів",
+            "Списки завдань",
+            "Огляд прогресу"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "demo-data",
+      "name": "DataLens",
+      "category": "software",
+      "demo": true,
+      "featured": false,
+      "status": "Demo concept",
+      "summary": "A concept for exploring datasets and visualizing key indicators.",
+      "description": "A sample application for viewing, filtering and summarizing structured data.",
+      "features": [
+        "Data import",
+        "Interactive filters",
+        "Summary reports"
+      ],
+      "technologies": [
+        "python",
+        "sql"
+      ],
+      "url": "",
+      "image": "",
+      "gallery": [],
+      "technologyNotes": {},
+      "translations": {
+        "ru": {
+          "status": "Демо-проект",
+          "summary": "Концепт приложения для изучения данных и визуализации показателей.",
+          "description": "Пример программы для просмотра, фильтрации и обобщения структурированных данных.",
+          "features": [
+            "Импорт данных",
+            "Интерактивные фильтры",
+            "Сводные отчёты"
+          ]
+        },
+        "uk": {
+          "status": "Демопроєкт",
+          "summary": "Концепт застосунку для дослідження даних і візуалізації показників.",
+          "description": "Приклад програми для перегляду, фільтрації та узагальнення структурованих даних.",
+          "features": [
+            "Імпорт даних",
+            "Інтерактивні фільтри",
+            "Зведені звіти"
+          ]
+        }
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "name": "Python",
+      "slug": "python",
+      "color": "#5aa7e9",
+      "symbol": "Py",
+      "description": "Python is a general-purpose programming language with readable syntax and a large library ecosystem. It is suited to scripts, data processing and desktop tools."
+    },
+    {
+      "name": "PHP",
+      "slug": "php",
+      "color": "#a7a5ed",
+      "symbol": "PHP",
+      "description": "PHP is a server-side language commonly used to build dynamic websites and applications that run on conventional web hosting."
+    },
+    {
+      "name": "JavaScript",
+      "slug": "javascript",
+      "color": "#f3d46b",
+      "symbol": "JS",
+      "description": "JavaScript is the programming language of interactive web pages. It runs in browsers and can also run on servers through environments such as Node.js."
+    },
+    {
+      "name": "React",
+      "slug": "react",
+      "color": "#65d9f3",
+      "symbol": "⚛",
+      "description": "React is a JavaScript library for building interfaces from reusable components. It updates the interface when application state changes, without requiring a full page reload."
+    },
+    {
+      "name": "Node.js",
+      "slug": "nodejs",
+      "color": "#9add8a",
+      "symbol": "N",
+      "description": "Node.js is a runtime that executes JavaScript outside a browser. Its event-driven architecture is useful for network applications and concurrent I/O operations."
+    },
+    {
+      "name": "SQL",
+      "slug": "sql",
+      "color": "#8d9bff",
+      "symbol": "DB",
+      "description": "SQL is a language for working with relational databases. It allows applications to define tables and relationships, select and change records, aggregate statistics and manage transactions. SQL dialects differ between database engines."
+    },
+    {
+      "name": "Supabase",
+      "slug": "supabase",
+      "color": "#55d9a0",
+      "symbol": "S",
+      "description": "Supabase is a backend platform built around PostgreSQL, offering authentication, storage and APIs."
+    },
+    {
+      "name": "HTML / CSS",
+      "slug": "html-css",
+      "color": "#ffa278",
+      "symbol": "</>",
+      "description": "HTML describes the structure of a web page; CSS controls visual styling, layout, typography and responsive behavior."
+    },
+    {
+      "name": "TypeScript",
+      "slug": "typescript",
+      "color": "#72b5ff",
+      "symbol": "TS",
+      "description": "TypeScript extends JavaScript with static types and tooling that catches many mistakes before execution."
+    },
+    {
+      "name": "Lua",
+      "slug": "lua",
+      "color": "#9c9bff",
+      "symbol": "Lua",
+      "description": "Lua is a lightweight scripting language often embedded in games and applications. Luau is a related language used by Roblox."
+    },
+    {
+      "name": "Java",
+      "slug": "java",
+      "color": "#ffab76",
+      "symbol": "Java",
+      "description": "Java is a statically typed language running on the JVM, widely used for backend services and cross-platform applications."
+    },
+    {
+      "name": "MySQL",
+      "slug": "mysql",
+      "color": "#74c8ff",
+      "symbol": "My",
+      "description": "MySQL is a relational database management system using SQL. It supports structured records, indexes and transactions."
+    },
+    {
+      "name": "PostgreSQL",
+      "slug": "postgresql",
+      "color": "#8cb8fa",
+      "symbol": "Pg",
+      "description": "PostgreSQL is an open-source relational database with rich data types, constraints and advanced SQL features."
+    },
+    {
+      "name": "MariaDB",
+      "slug": "mariadb",
+      "color": "#a6b7ff",
+      "symbol": "Ma",
+      "description": "MariaDB is a relational database developed from MySQL, with significant compatibility but differences in features and behavior."
+    },
+    {
+      "name": "SQLite",
+      "slug": "sqlite",
+      "color": "#74d9fa",
+      "symbol": "Lite",
+      "description": "SQLite is an embedded relational database that stores data in a local file instead of a separate database server."
+    },
+    {
+      "name": "Socket.IO",
+      "slug": "socketio",
+      "color": "#d2e1ff",
+      "symbol": "IO",
+      "description": "Socket.IO is a library for bidirectional event-based communication between clients and servers, with connection handling and fallback transports."
+    },
+    {
+      "name": "Vite",
+      "slug": "vite",
+      "color": "#b19dff",
+      "symbol": "V",
+      "description": "Vite is a frontend development and build tool. It provides a development server and produces optimized static assets for deployment."
+    },
+    {
+      "name": "Git / GitHub",
+      "slug": "git",
+      "color": "#ff916f",
+      "symbol": "Git",
+      "description": "Git tracks changes in source code; GitHub hosts repositories and supports collaboration and automated deployment workflows."
+    },
+    {
+      "name": "Telegram Bot API",
+      "slug": "telegram-api",
+      "color": "#67caff",
+      "symbol": "TG",
+      "description": "Telegram Bot API lets applications send and receive messages and provide commands, buttons, and other bot features."
+    },
+    {
+      "name": "OpenAI API",
+      "slug": "openai-api",
+      "color": "#77e4c6",
+      "symbol": "AI",
+      "description": "OpenAI API connects applications to AI models for processing language and other supported inputs. It can be paired with project knowledge and controlled tools."
+    },
+    {
+      "name": "PyQt",
+      "slug": "pyqt",
+      "color": "#88db92",
+      "symbol": "Qt",
+      "description": "PyQt provides Python bindings for the Qt interface framework for desktop applications."
+    }
+  ]
+}
