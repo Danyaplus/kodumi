@@ -29,6 +29,7 @@ jobs:
       - name: Build website
         env:
           VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          VITE_ADMIN_API_URL: ${{ vars.VITE_ADMIN_API_URL }}
         run: npm run build
       - name: Verify generated website
         run: |
