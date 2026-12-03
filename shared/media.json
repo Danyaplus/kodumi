@@ -1,5 +1,18 @@
 {
-  "services": {},
+  "services": {
+    "games": "media/services/games.webp",
+    "software": "media/services/software.webp",
+    "telegram": "media/services/telegram.webp",
+    "ai": "media/services/ai.webp",
+    "backend": "media/services/backend.webp",
+    "database": "media/services/database.webp",
+    "admin": "media/services/admin.webp",
+    "ui": "media/services/ui.webp",
+    "accounts": "media/services/accounts.webp",
+    "commerce": "media/services/commerce.webp",
+    "custom": "media/services/custom.webp",
+    "web": "media/a5ec09f1-ff6e-40b2-869b-d66825d33112.jpg"
+  },
   "about": "",
   "projects": {}
 }
