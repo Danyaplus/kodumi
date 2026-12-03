@@ -1,4 +1,4 @@
-name: Deploy Kodumi
+name: Deploy WeCanDoWeb
 
 on:
   push:
