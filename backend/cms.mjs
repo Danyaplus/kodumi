@@ -1,0 +1,37 @@
+const plain=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+const slug=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const langs=['en','ru','uk'];
+const serviceIds=['web','games','software','telegram','ai','backend','database','admin','ui','accounts','commerce','custom'];
+const categories=['web','games','software','bots','other'];
+const fail=()=>{throw Object.assign(Error('Некорректные данные CMS. Проверьте поля, ссылки и уникальность идентификаторов.'),{status:400});};
+const str=(x,n=12000)=>typeof x==='string'&&x.length<=n;
+const textList=x=>Array.isArray(x)&&x.length<=200&&x.every(v=>str(v));
+const url=x=>str(x,2048)&&(!x||/^https?:\/\//i.test(x)&&(()=>{try{return !!new URL(x).hostname;}catch{return false;}})());
+const keys=(o,allowed)=>plain(o)&&Object.keys(o).every(k=>allowed.includes(k));
+const safeKey=k=>!['__proto__','prototype','constructor'].includes(k);
+function translation(t){return keys(t,['name','status','summary','description','features','highlights','modules','technologyNotes'])&&Object.entries(t).every(([k,v])=>k==='highlights'?Array.isArray(v)&&v.length<=100&&v.every(a=>Array.isArray(a)&&a.length===2&&a.every(x=>str(x))):k==='features'||k==='modules'?textList(v):k==='technologyNotes'?plain(v)&&Object.keys(v).every(k=>safeKey(k)&&slug.test(k))&&Object.values(v).every(x=>str(x)):str(v));}
+export function validateSite(input,old){
+ if(!plain(input)||!Array.isArray(input.projects)||!Array.isArray(input.technologies)||input.projects.length>200||input.technologies.length>200)fail();
+ const output={...old};
+ for(const k of ['email','telegramUrl','githubUrl','portfolioUrl']){const v=input[k];if(k==='email'?!(str(v,254)&&(!v||/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(v))):!url(v))fail();output[k]=v;}
+ const ids=new Set();for(const t of input.technologies){if(!keys(t,['slug','name','color','symbol','description','translations'])||!str(t.slug,80)||!slug.test(t.slug)||ids.has(t.slug)||!str(t.name,100)||!t.name.trim()||!/^#[0-9a-f]{6}$/i.test(t.color)||!str(t.symbol,20)||!str(t.description)||t.translations!==undefined&&(!keys(t.translations,langs)||!Object.values(t.translations).every(v=>keys(v,['description','application'])&&Object.values(v).every(x=>str(x)))))fail();ids.add(t.slug);}
+ // Existing routes and the SQL-related UI rely on these identifiers.
+ if(old.technologies.some(t=>!ids.has(t.slug)))fail();
+ const pids=new Set();for(const p of input.projects){if(!keys(p,['slug','name','category','status','featured','demo','summary','description','technologies','features','url','image','gallery','technologyNotes','translations','highlights','modules'])||!str(p.slug,80)||!slug.test(p.slug)||pids.has(p.slug)||!str(p.name,150)||!p.name.trim()||!categories.includes(p.category)||!str(p.status,150)||!str(p.summary)||!str(p.description)||typeof p.featured!=='boolean'||p.demo!==undefined&&typeof p.demo!=='boolean'||!Array.isArray(p.technologies)||p.technologies.some(t=>!ids.has(t))||new Set(p.technologies).size!==p.technologies.length||!textList(p.features)||!url(p.url)||!translation(Object.fromEntries(Object.entries(p).filter(([k])=>['highlights','modules','technologyNotes'].includes(k))))||p.translations!==undefined&&(!keys(p.translations,langs)||!Object.values(p.translations).every(translation)))fail();
+ // Media is managed exclusively by the existing validated media API, not arbitrary URLs.
+ const prev=old.projects.find(x=>x.slug===p.slug);if(JSON.stringify(p.image??'')!==JSON.stringify(prev?.image??'')||JSON.stringify(p.gallery??[])!==JSON.stringify(prev?.gallery??[]))fail();pids.add(p.slug);}
+ output.projects=input.projects;output.technologies=input.technologies;
+ const cms=input.cms||{};if(!keys(cms,['messages','services','seo','history','appearance','news','reviews']))fail();
+ const messages=cms.messages||{},services=cms.services||{},seo=cms.seo||{};
+ if(!keys(messages,langs)||!keys(services,langs)||!plain(seo)||Object.keys(seo).length>300)fail();
+ for(const map of Object.values(messages)){if(!plain(map)||Object.keys(map).length>600)fail();for(const [k,v] of Object.entries(map))if(!/^(home|nav|common|footer|pages|portfolioBanner|carousel|categories|breadcrumbs|filters|projectPage|technologiesPage)\.[\w.]+$/.test(k)||!k.split('.').every(safeKey)||!str(v))fail();}
+ for(const map of Object.values(services)){if(!keys(map,serviceIds))fail();for(const v of Object.values(map))if(!keys(v,['title','text','points'])||Object.entries(v).some(([k,x])=>k==='points'?!textList(x):!str(x)))fail();}
+ for(const [k,v] of Object.entries(seo)){if(!/^\/(?:[a-z0-9-]+\/)*$/.test(k)||k==='/admin/'||!keys(v,['title','description'])||!Object.values(v).every(x=>str(x,500)))fail();}
+ const appearance=cms.appearance||{},sections=['services','projects','technologies','portfolio','news','reviews'];
+ if(!keys(appearance,['accent','order','hidden','motion','hero'])||appearance.accent!==undefined&&!/^#[0-9a-f]{6}$/i.test(appearance.accent)||appearance.order!==undefined&&(!Array.isArray(appearance.order)||appearance.order.length!==sections.length||new Set(appearance.order).size!==sections.length||appearance.order.some(x=>!sections.includes(x)))||appearance.hidden!==undefined&&(!Array.isArray(appearance.hidden)||appearance.hidden.some(x=>!sections.includes(x)))||appearance.motion!==undefined&&typeof appearance.motion!=='boolean'||appearance.hero!==undefined&&!['normal','compact','large'].includes(appearance.hero))fail();
+ const news=cms.news||[],reviews=cms.reviews||[];
+ for(const [items,fields] of [[news,['id','title','text','date','visible','lang']],[reviews,['id','name','text','rating','visible','lang']]]){if(!Array.isArray(items)||items.length>100||new Set(items.map(x=>x?.id)).size!==items.length)fail();for(const item of items){if(!keys(item,fields)||!str(item.id,80)||!slug.test(item.id)||!str(item.text,5000)||!langs.includes(item.lang)||typeof item.visible!=='boolean')fail();if(items===news?(!str(item.title,150)||!item.title.trim()||!str(item.date,10)||!/^\d{4}-\d{2}-\d{2}$/.test(item.date)||!Number.isFinite(Date.parse(item.date))):(!str(item.name,150)||!item.name.trim()||!Number.isInteger(item.rating)||item.rating<1||item.rating>5))fail();}}
+ output.cms={messages,services,seo,appearance,news,reviews,history:Array.isArray(old.cms?.history)?old.cms.history.slice(0,199):[]};
+ if(Buffer.byteLength(JSON.stringify(output))>700000)fail();return output;
+}
+export function recordPublication(site,old,media,oldMedia,uploads,actor){const labels=[];const changed=(a,b)=>JSON.stringify(a)!==JSON.stringify(b);if(changed(site.projects,old.projects))labels.push('Проекты');if(changed(site.technologies,old.technologies))labels.push('Технологии');if(changed(site.cms.messages,old.cms?.messages||{}))labels.push('Тексты и переводы');if(changed(site.cms.services,old.cms?.services||{})||changed(media.services,oldMedia.services))labels.push('Направления');if(changed(media.about,oldMedia.about))labels.push('Баннер компании');if(changed(media.projects,oldMedia.projects))labels.push('Медиа проектов');if(changed(site.cms.seo,old.cms?.seo||{}))labels.push('SEO');if(['email','telegramUrl','githubUrl','portfolioUrl'].some(k=>changed(site[k],old[k])))labels.push('Контакты');if(changed(site.cms.appearance,old.cms?.appearance||{}))labels.push('Оформление');if(changed(site.cms.news,old.cms?.news||[]))labels.push('Новости');if(changed(site.cms.reviews,old.cms?.reviews||[]))labels.push('Отзывы');site.cms.history=[{date:new Date().toISOString(),title:labels.join(' · ')||'Публикация CMS',uploads},...site.cms.history].slice(0,200);}

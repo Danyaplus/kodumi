@@ -1,0 +1,15 @@
+{
+  "name": "wecandoweb-backend",
+  "private": true,
+  "version": "3.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
