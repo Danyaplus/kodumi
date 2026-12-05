@@ -1,0 +1,64 @@
+/* Homepage only — existing CMS assets and content remain untouched. */
+.home-page .hero{padding-top:clamp(12px,1.65vw,24px);padding-bottom:clamp(8px,1.5vw,22px)}
+.home-page .hero-card{min-height:clamp(350px,31vw,460px);border-radius:22px;border-color:#448fdb8c;box-shadow:0 20px 55px #02091b75,0 0 26px #267aff15,inset 0 1px 0 #a7dcff20}
+.home-page .hero-card:before{background:linear-gradient(90deg,#030b1bea 0%,#030b1bb0 27%,#030b1b3d 51%,transparent 72%)}
+.home-page .hero-overlay{max-width:55%;padding:clamp(24px,4vw,56px)}
+.home-page .hero .eyebrow{font-size:11px;letter-spacing:.16em;color:#8ed4ff;margin-bottom:16px}
+.home-page .hero h1{font-size:clamp(34px,3.9vw,58px);line-height:1.07;letter-spacing:-.045em;color:#f5f9ff;text-wrap:balance}
+.home-page .hero p{font-size:clamp(14px,1.15vw,16px);line-height:1.65;max-width:48ch;margin:18px 0 25px;color:#d5e5f9}
+.home-page .hero .actions{gap:12px}
+.home-page .hero .actions .btn{min-height:46px;padding:12px 19px;border-radius:10px;transition:background .22s,border-color .22s,box-shadow .22s,transform .22s}
+.home-page .hero .actions .primary{background:linear-gradient(115deg,#1689eb,#2553dc);border-color:#64bcff;box-shadow:0 7px 24px #167fff42}
+.home-page .hero .actions .btn:not(.primary){background:#10233bd9;border-color:#5383b778}
+.home-page .hero .actions .primary:hover{background:linear-gradient(115deg,#2fa7fc,#3867ef);box-shadow:0 8px 28px #168bff55}
+.home-page .hero .actions .btn:not(.primary):hover{background:#193c61;border-color:#76c3ff}
+.home-page .section{padding-block:clamp(23px,2.7vw,40px)}
+.home-page .section+.section{border-top-color:#365c8d45}
+.home-page .section-head{margin-bottom:clamp(14px,1.7vw,22px)}
+.home-page .home-services .service{transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.home-page .home-services .service:focus-visible{outline:2px solid #86d4ff;outline-offset:3px}
+.home-page .home-about-panel{border-radius:14px;border-color:#4c88c676}
+.home-page .home-showcase{row-gap:24px}
+.home-page .tech-panel,.home-page .portfolio-banner{border-radius:15px}
+.home-page .textlink .ico{transition:transform .22s ease}
+@media(hover:hover) and (pointer:fine){
+  .home-page .home-services .service:hover{transform:translateY(-3px);border-color:#63b7fc;box-shadow:0 9px 24px #030c224f,0 0 14px #298bff23}
+  .home-page .textlink:hover .ico{transform:translateX(3px)}
+}
+/* No hidden initial state: no blank screen if scripts fail, no hydration shift. */
+@media(prefers-reduced-motion:no-preference){
+  .home-page .hero .eyebrow,.home-page .hero h1,.home-page .hero p,.home-page .hero .actions{animation:home-enter .58s cubic-bezier(.2,.7,.2,1) backwards}
+  .home-page .hero h1{animation-delay:65ms}
+  .home-page .hero p{animation-delay:115ms}
+  .home-page .hero .actions{animation-delay:165ms}
+  .home-page .home-revealed{animation:home-enter .48s cubic-bezier(.2,.7,.2,1)}
+  .home-page .services-grid>.service.home-revealed:nth-child(4n+2){animation-delay:35ms;animation-fill-mode:backwards}
+  .home-page .services-grid>.service.home-revealed:nth-child(4n+3){animation-delay:70ms;animation-fill-mode:backwards}
+  .home-page .services-grid>.service.home-revealed:nth-child(4n+4){animation-delay:105ms;animation-fill-mode:backwards}
+  .home-page .home-revealed:focus-within{animation:none}
+}
+@keyframes home-enter{from{opacity:.28;translate:0 12px}to{opacity:1;translate:0 0}}
+@media(max-width:900px){
+  .home-page .hero-card{min-height:330px}
+  .home-page .hero-overlay{max-width:60%;padding:26px}
+  .home-page .hero h1{font-size:clamp(30px,4.4vw,42px)}
+  .home-page .hero p{margin:12px 0 19px}
+}
+@media(max-width:600px){
+  .home-page .hero-card{min-height:0;border-radius:17px}
+  .home-page .hero-bg{height:clamp(165px,48vw,260px);min-height:0;object-position:right center}
+  .home-page .hero-card:before{display:none}
+  .home-page .hero-overlay{max-width:none;padding:4px 19px 23px}
+  .home-page .hero .eyebrow{font-size:10px;margin-bottom:10px}
+  .home-page .hero h1{font-size:clamp(28px,7.6vw,37px)}
+  .home-page .hero p{font-size:14px;margin:12px 0 18px}
+  .home-page .hero .actions{gap:8px}
+  .home-page .hero .actions .btn{padding:10px 11px;min-height:44px;flex:1 1 130px;white-space:normal}
+  .home-page .section{padding-block:23px}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page .hero .btn,.home-page .service,.home-page .textlink .ico{transition:none}
+  .home-page .hero .btn:hover,.home-page .service:hover,.home-page .textlink:hover .ico{transform:none}
+}
+
+.cms-home-layout{display:flex;flex-direction:column}.cms-home-layout>section{min-width:0}.home-page .hero .actions .primary{background:linear-gradient(115deg,var(--cms-accent,#329cff),#2553dc)}.home-page .showcase-accent{color:var(--cms-accent,#329cff)}.home-page.cms-hero-compact .hero-card{min-height:280px}.home-page.cms-hero-large .hero-card{min-height:clamp(380px,40vw,600px)}.home-page.cms-no-motion *{animation:none!important;transition:none!important}@media(max-width:600px){.home-page.cms-hero-large .hero-card,.home-page.cms-hero-compact .hero-card{min-height:0}}
