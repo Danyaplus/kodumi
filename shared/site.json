@@ -474,10 +474,28 @@
     },
     "services": {},
     "seo": {},
-    "appearance": {},
+    "appearance": {
+      "accent": "#329cff",
+      "order": [
+        "services",
+        "projects",
+        "technologies",
+        "portfolio",
+        "news",
+        "reviews"
+      ],
+      "hidden": [],
+      "motion": true,
+      "hero": "normal"
+    },
     "news": [],
     "reviews": [],
     "history": [
+      {
+        "date": "2026-12-07T22:39:19.915Z",
+        "title": "Оформление",
+        "uploads": 0
+      },
       {
         "date": "2026-12-07T22:37:08.261Z",
         "title": "Проекты",
