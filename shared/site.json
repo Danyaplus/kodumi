@@ -31,7 +31,7 @@
         "Chat and personalization",
         "Platform administration"
       ],
-      "url": "",
+      "url": "https://kodumi.wecandoweb.com/",
       "image": "",
       "gallery": [],
       "technologyNotes": {
@@ -478,6 +478,11 @@
     "news": [],
     "reviews": [],
     "history": [
+      {
+        "date": "2026-12-07T22:37:08.261Z",
+        "title": "Проекты",
+        "uploads": 0
+      },
       {
         "date": "2026-12-05T11:01:53.565Z",
         "title": "Тексты и переводы",
