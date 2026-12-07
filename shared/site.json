@@ -488,18 +488,14 @@
       "motion": true,
       "hero": "normal"
     },
-    "news": [
-      {
-        "id": "583bbc25-d83f-4189-b114-0d338bf053c3",
-        "title": "Новая новость",
-        "date": "2026-12-07",
-        "text": "тото",
-        "lang": "ru",
-        "visible": true
-      }
-    ],
+    "news": [],
     "reviews": [],
     "history": [
+      {
+        "date": "2026-12-07T22:45:07.328Z",
+        "title": "Новости",
+        "uploads": 0
+      },
       {
         "date": "2026-12-07T22:41:04.181Z",
         "title": "Новости",
